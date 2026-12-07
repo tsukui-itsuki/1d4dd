@@ -84,13 +84,13 @@
     <div class="profile__main">
     <h2 class="profile__name">津久井 五月 <span class="profile__name-en">TSUKUI Itsuki</span></h2>
     <p class="profile__text">作家。1992年生まれ。東京大学・同大学院で建築学を専攻。2017年、長篇小説『コルヌトピア』でハヤカワSFコンテスト大賞を受賞しデビュー。27年1月、長篇第二作となる『33℃の骸』を刊行。現実のすぐ隣にあるようなリアリティと感情の力を持つフィクションを目指し、さまざまなテクノロジーを題材にしたSFやノワールなどを手掛けています。</p>
-    <div class="profile__contact" id="contact">
-      <p>contact：<span>tsukui［at］1d4dd.com</span></p>
-      <p>X：<a href="https://x.com/Tsukkuny" target="_blank" rel="noopener"><span class="ul">@Tsukkuny</span><span class="ar" aria-hidden="true">↗</span></a></p>
+    <dl class="profile__contact" id="contact">
+      <dt>contact</dt><dd>：<span>tsukui［at］1d4dd.com</span></dd>
+      <dt>X</dt><dd>：<a href="https://x.com/Tsukkuny" target="_blank" rel="noopener"><span class="ul">@Tsukkuny</span><span class="ar" aria-hidden="true">↗</span></a></dd>
+    </dl>
     </div>
-    </div>
-    <!-- プロフィール写真（PC・タブレットのみ表示。切り抜かずに元の余白のまま使う） -->
-    <img class="profile__photo" src="/assets/images/profile.jpg" alt="津久井五月" width="160" height="160">
+    <!-- プロフィール写真（現在は hidden で非表示。戻すときは hidden を消す。PC・タブレットのみ表示。切り抜かずに元の余白のまま使う） -->
+    <img hidden class="profile__photo" src="/assets/images/profile.jpg" alt="津久井五月" width="160" height="160">
   </div>
 </section>
 
@@ -107,8 +107,8 @@
         </p>
         <p>「ラクタソーマ」と呼ばれる薬剤の普及により、常温での臓器・遺体の長期保存が可能となった近未来。巨大シンジケート「紅聖母教団」を筆頭に、無数のボディブローカー（遺体仲買人）が暗躍していた。密売市場の根絶を目指す国際機関職員の韓俊彦は、同僚の黎英基、そして息子を市場に奪われた一般人の朔優美とともに、東京での極秘任務に臨むが……。</p>
         <div class="newbook__buttons">
-          <span class="btn is-disabled" aria-disabled="true">出版社のページ<span class="ar" aria-hidden="true">↗</span></span>
-          <span class="btn is-disabled" aria-disabled="true">版元ドットコム<span class="ar" aria-hidden="true">↗</span></span>
+          <span class="btn is-disabled" aria-disabled="true" hidden>出版社のページ<span class="ar" aria-hidden="true">↗</span></span>
+          <a class="btn" href="https://www.hanmoto.com/bd/isbn/9784152105820" target="_blank" rel="noopener">版元ドットコム<span class="ar" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>
