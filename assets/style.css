@@ -105,15 +105,15 @@ a:hover .ul, a.ul:hover { text-decoration-thickness: 2px; }
 /* ---------- プロフィール ---------- */
 
 .profile { padding-top: 72px; padding-bottom: 56px; display: flex; align-items: flex-start; gap: 48px; }
-.profile__main { flex: 0 1 44em; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.profile__main { flex: 0 1 40.5em; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
 /* 写真は右端（ナビゲーションの右端）に揃える。スマホでは非表示 */
 .profile__photo { flex: 0 0 160px; width: 160px; height: 160px; margin-left: auto; border-radius: 4px; display: block; }
 .profile__name { font-size: 22px; font-weight: 700; line-height: 1.5; color: var(--accent); }
 .profile__name-en { font-size: 14px; font-weight: 400; color: var(--sub); }
 /* プロフィール文：PCで4行に収まり、最終行もほぼ埋まる幅（文言を変えたら調整） */
-.profile__text { max-width: 44em; }
+.profile__text { max-width: 40.5em; }
 .profile__contact { margin-top: 8px; font-size: 15px; color: var(--sub); }
-.profile__contact > p > span { color: var(--accent); }
+.profile__contact > p > span, .profile__contact a { color: var(--accent); }
 .profile__contact > p + p { margin-top: 4px; }
 
 /* ---------- 新刊 ---------- */
