@@ -37,6 +37,7 @@
 ```
 
 ヘッダーとフッターは各HTMLに直接書いています（共通化の仕組みはなし）。
+**style.css を変えたら**、index.html・works/index.html・404.html の `<link rel="stylesheet" href="/assets/style.css?v=…">` の `v=` の値（日付など）を3ファイルとも新しくする。こうしないと、見る人のブラウザに古い CSS が残り、表示が崩れることがある。
 **ヘッダー・フッターを変えるときは index.html と works/index.html の両方を直す。**
 
 ## 3. デザインの基本（assets/style.css の :root）
