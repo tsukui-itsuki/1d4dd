@@ -130,7 +130,7 @@ a:hover .ul, a.ul:hover { text-decoration-thickness: 2px; }
 }
 .newbook__cover {
   flex: 0 0 240px;
-  aspect-ratio: 3 / 4.3;
+  aspect-ratio: 1200 / 1729;   /* 『33℃の骸』の書影の縦横比（切れないように画像と同じにする） */
   border-radius: 4px;
   overflow: hidden;
 }
@@ -236,7 +236,7 @@ a:hover .ul, a.ul:hover { text-decoration-thickness: 2px; }
 
 /* PC：書影の下端が新刊欄のボタンの下端と揃う大きさ（紹介文の行数が変わったら幅を調整） */
 @media (min-width: 960px) {
-  .newbook__cover { flex-basis: 321px; }
+  .newbook__cover { flex-basis: 319.5px; }
 }
 
 @media (max-width: 600px) {
