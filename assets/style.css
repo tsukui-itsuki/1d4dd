@@ -234,6 +234,11 @@ a:hover .ul, a.ul:hover { text-decoration-thickness: 2px; }
 
 /* ---------- スマホ（幅600px以下） ---------- */
 
+/* PC：書影の下端が新刊欄のボタンの下端と揃う大きさ（紹介文の行数が変わったら幅を調整） */
+@media (min-width: 960px) {
+  .newbook__cover { flex-basis: 321px; }
+}
+
 @media (max-width: 600px) {
   .site-nav { display: none; }
   .profile__photo { display: none; }
