@@ -28,7 +28,7 @@
 │   ├── style.css       全ページ共通のスタイル（色・余白・部品）
 │   ├── favicon.svg     ブラウザのタブのアイコン（灰色の角丸に、オレンジの「D」）
 │   ├── apple-touch-icon.png  iPhoneのホーム画面などに使う 180×180px のアイコン
-│   └── images/         画像の置き場所（profile.jpg＝プロフィール写真、ogp-33c-3.jpg＝SNS共有用画像、ogp.png＝同じく文字だけの版（予備）。書影もここへ）
+│   └── images/         画像の置き場所（profile.jpg＝プロフィール写真、ogp-33c-4.jpg＝SNS共有用画像、ogp.png＝同じく文字だけの版（予備）。書影もここへ）
 ├── sitemap.xml         検索エンジン向けのページ一覧（ページを増やしたら追記し、lastmod を更新）
 ├── robots.txt          検索エンジン向けの設定（全ページ許可・サイトマップの場所）
 ├── CNAME               GitHub Pages 用の独自ドメイン設定（中身は 1d4dd.com）
@@ -165,7 +165,7 @@
 
 ## 6. 未確定・今後の作業（TODO）
 
-- SNS共有用画像（OGP、1200×630px）は、帯なし書影入りの `assets/images/ogp-33c-3.jpg` を設定済み。差し替えるときは、SNS側に古い画像が残らないよう**別のファイル名**で置き、index.html と works/index.html の `og:image`・`og:image:alt` を両方直す。
+- SNS共有用画像（OGP、1200×630px）は、帯なし書影入りの `assets/images/ogp-33c-4.jpg` を設定済み（文字は中央揃え、書体は Noto Serif JP の極太。サイト本体の書体とは別）。差し替えるときは、SNS側に古い画像が残らないよう**別のファイル名**で置き、index.html と works/index.html の `og:image`・`og:image:alt` を両方直す。
 - 現在、未着手の作業はなし。
 
 ## 7. Claude に修正を頼むときの進め方
